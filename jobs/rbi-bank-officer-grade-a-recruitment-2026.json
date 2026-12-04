@@ -1,7 +1,7 @@
 {
   "title": "RBI Bank Officer Grade-A Recruitment 2026",
   "source_url": "https://sarkariresult.com.cm/rbi-officer-grade-a-2026/",
-  "summary": "Reserve Bank of India (RBI) has released a short notice on its official website for the recruitment of Bank Officer Grade-A posts. This recruitment is for 40 posts . RBI Application Form will start on 04 December 2026 & the candidates can apply until 24 December 2026 . The Minimum age required is 21 Years & The Maximum Age Is 30 Years as on 01 April 2026. Candidates must check the complete details for RBI Bank Officer Grade-A Recruitment 2026 which has given below.",
+  "summary": "Reserve Bank of India (RBI) has released a Notification on its official website for the recruitment of Bank Officer Grade-A posts. This recruitment is for 40 posts . RBI Application Form has started on 04 December 2026 & the candidates can apply until 24 December 2026 . The Minimum age required is 21 Years & The Maximum Age Is 28 Years as on 01 December 2026. Candidates must check the complete details for RBI Bank Officer Grade-A Recruitment 2026 which has given below.",
   "organization": "Not specified",
   "total_vacancies": "40",
   "post_wise_vacancies": [
@@ -18,7 +18,7 @@
   ],
   "category_wise_vacancies": [],
   "qualification": "Grade ‘A – General Cadre",
-  "age_limit": "Minimum: 21 years | Maximum: 30 years",
+  "age_limit": "Minimum: 21 years | Maximum: 28 years",
   "age_relaxation": "As per government rules",
   "salary": "Not specified",
   "application_fee": "For General, OBC, EWS : ₹ 850/-",
@@ -42,12 +42,14 @@
     "answer_key_status": "Not mentioned",
     "result_status": "Not mentioned"
   },
-  "apply_link": "",
+  "apply_link": "https://ibpsreg.ibps.in/rbiocsgaug26/",
   "notification_link": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/RBI-Grade-A-Recruitment-2026-Short-Notice.webp",
   "official_website": "https://www.rbi.org.in/",
   "result_link": "",
   "admit_card_link": "",
   "answer_key_link": "",
+  "notification_attachment_sent": true,
+  "notification_attachment_pending": false,
   "verification": {
     "verification_status": "NEEDS_REVIEW",
     "official_domains_expected": [],
@@ -58,7 +60,107 @@
       "Official domain is not known for this organization yet."
     ]
   },
-  "notification_attachment_sent": true,
-  "notification_attachment_pending": false,
-  "processed_at": "2026-12-01T12:23:05.907332+00:00"
+  "previous_version": {
+    "title": "RBI Bank Officer Grade-A Recruitment 2026",
+    "source_url": "https://sarkariresult.com.cm/rbi-officer-grade-a-2026/",
+    "summary": "Reserve Bank of India (RBI) has released a short notice on its official website for the recruitment of Bank Officer Grade-A posts. This recruitment is for 40 posts . RBI Application Form will start on 04 December 2026 & the candidates can apply until 24 December 2026 . The Minimum age required is 21 Years & The Maximum Age Is 30 Years as on 01 April 2026. Candidates must check the complete details for RBI Bank Officer Grade-A Recruitment 2026 which has given below.",
+    "organization": "Not specified",
+    "total_vacancies": "40",
+    "post_wise_vacancies": [
+      [
+        [
+          "Post Name",
+          "No. Of Post"
+        ],
+        [
+          "Officers in Grade A – General Cadre",
+          "40"
+        ]
+      ]
+    ],
+    "category_wise_vacancies": [],
+    "qualification": "Grade ‘A – General Cadre",
+    "age_limit": "Minimum: 21 years | Maximum: 30 years",
+    "age_relaxation": "As per government rules",
+    "salary": "Not specified",
+    "application_fee": "For General, OBC, EWS : ₹ 850/-",
+    "important_dates": {
+      "application_start": "04 December 2026",
+      "application_last_date": "24 December 2026",
+      "fee_payment_last_date": "24 December 2026",
+      "correction_date": "Not mentioned",
+      "exam_date": "18 January 2027",
+      "admit_card": "Before Exam Result Date : Will Be Updated Here Soon Candidates are advised to co",
+      "result": "Not mentioned"
+    },
+    "selection_process": [
+      "Online Examination (CBT) Language Proficiency Test (LPT) Final Merit List",
+      "Online Examination (CBT)",
+      "Final Merit List"
+    ],
+    "event_statuses": {
+      "admit_card_status": "Admit Card: Before Exam",
+      "exam_city_status": "Not mentioned",
+      "answer_key_status": "Not mentioned",
+      "result_status": "Not mentioned"
+    },
+    "apply_link": "",
+    "notification_link": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/RBI-Grade-A-Recruitment-2026-Short-Notice.webp",
+    "official_website": "https://www.rbi.org.in/",
+    "result_link": "",
+    "admit_card_link": "",
+    "answer_key_link": "",
+    "verification": {
+      "verification_status": "NEEDS_REVIEW",
+      "official_domains_expected": [],
+      "official_source_checked": false,
+      "official_source_url": "",
+      "checks": [],
+      "verification_notes": [
+        "Official domain is not known for this organization yet."
+      ]
+    },
+    "notification_attachment_sent": true,
+    "notification_attachment_pending": false,
+    "processed_at": "2026-12-01T12:23:05.907332+00:00"
+  },
+  "change_history": [
+    {
+      "detected_at": "2026-12-04T08:23:13.809279+00:00",
+      "change_type": "MATERIAL_UPDATE",
+      "changes": [
+        {
+          "field": "age_limit",
+          "label": "Age limit",
+          "old": "Minimum: 21 years | Maximum: 30 years",
+          "new": "Minimum: 21 years | Maximum: 28 years"
+        },
+        {
+          "field": "apply_link",
+          "label": "Apply link",
+          "old": "Not mentioned",
+          "new": "https://ibpsreg.ibps.in/rbiocsgaug26/"
+        }
+      ]
+    }
+  ],
+  "last_update": {
+    "has_material_update": true,
+    "change_type": "MATERIAL_UPDATE",
+    "changes": [
+      {
+        "field": "age_limit",
+        "label": "Age limit",
+        "old": "Minimum: 21 years | Maximum: 30 years",
+        "new": "Minimum: 21 years | Maximum: 28 years"
+      },
+      {
+        "field": "apply_link",
+        "label": "Apply link",
+        "old": "Not mentioned",
+        "new": "https://ibpsreg.ibps.in/rbiocsgaug26/"
+      }
+    ]
+  },
+  "processed_at": "2026-12-04T08:23:13.809317+00:00"
 }
