@@ -1,7 +1,7 @@
 {
   "title": "Bihar BSEB DElEd Admission Form 2027",
   "source_url": "https://sarkariresult.com.cm/bseb-deled-2027/",
-  "summary": "Bihar School Examination Board BSEB Patna , has released a Notification on its official website for the Admission Of Diploma In Elementary Education (D.El.Ed) For Two Years Course Program For Session 2027-29. Through Combined Entrance Examination-2027. The BSEB application process has started on 01 December 2026 , and the candidates can apply until 10 December 2026. Candidates must check the complete details for Bihar BSEB DElEd Admission Form 2027, which are given below.",
+  "summary": "Bihar School Examination Board BSEB Patna , has released a Notification on its official website for the Admission Of Diploma In Elementary Education (D.El.Ed) For Two Years Course Program For Session 2027-29. Through Combined Entrance Examination-2027. The BSEB application process has started on 01 December 2026 , and the candidates can apply until 16 December 2026 Extended. Candidates must check the complete details for Bihar BSEB DElEd Admission Form 2027, which are given below.",
   "organization": "Not specified",
   "total_vacancies": "Not specified",
   "post_wise_vacancies": [],
@@ -13,8 +13,8 @@
   "application_fee": "For General, EBC, EWS, BC : ₹ 960/-",
   "important_dates": {
     "application_start": "01 December 2026",
-    "application_last_date": "10 December 2026",
-    "fee_payment_last_date": "10 December 2026 1st Dummy Admit Card : Notify Later 1st Dummy Admit Card",
+    "application_last_date": "16 December 2026 Extended",
+    "fee_payment_last_date": "16 December 2026 1st Dummy Admit Card : Notify Later 1st Dummy Admit Card",
     "correction_date": "Notify Later",
     "exam_date": "Notify Later",
     "admit_card": "Notify Later 1st Dummy Admit Card Correction Date : Notify Later 2nd Dummy Admit",
@@ -36,6 +36,8 @@
   "result_link": "",
   "admit_card_link": "",
   "answer_key_link": "",
+  "notification_attachment_sent": true,
+  "notification_attachment_pending": false,
   "verification": {
     "verification_status": "NEEDS_REVIEW",
     "official_domains_expected": [],
@@ -46,7 +48,95 @@
       "Official domain is not known for this organization yet."
     ]
   },
-  "notification_attachment_sent": true,
-  "notification_attachment_pending": false,
-  "processed_at": "2026-12-01T12:23:27.683575+00:00"
+  "previous_version": {
+    "title": "Bihar BSEB DElEd Admission Form 2027",
+    "source_url": "https://sarkariresult.com.cm/bseb-deled-2027/",
+    "summary": "Bihar School Examination Board BSEB Patna , has released a Notification on its official website for the Admission Of Diploma In Elementary Education (D.El.Ed) For Two Years Course Program For Session 2027-29. Through Combined Entrance Examination-2027. The BSEB application process has started on 01 December 2026 , and the candidates can apply until 10 December 2026. Candidates must check the complete details for Bihar BSEB DElEd Admission Form 2027, which are given below.",
+    "organization": "Not specified",
+    "total_vacancies": "Not specified",
+    "post_wise_vacancies": [],
+    "category_wise_vacancies": [],
+    "qualification": "D.El.Ed (For Two Years Course Program) Admission For Year 2027 – 29",
+    "age_limit": "Minimum: 17 years",
+    "age_relaxation": "As per government rules",
+    "salary": "Not specified",
+    "application_fee": "For General, EBC, EWS, BC : ₹ 960/-",
+    "important_dates": {
+      "application_start": "01 December 2026",
+      "application_last_date": "10 December 2026",
+      "fee_payment_last_date": "10 December 2026 1st Dummy Admit Card : Notify Later 1st Dummy Admit Card",
+      "correction_date": "Notify Later",
+      "exam_date": "Notify Later",
+      "admit_card": "Notify Later 1st Dummy Admit Card Correction Date : Notify Later 2nd Dummy Admit",
+      "result": "Not mentioned"
+    },
+    "selection_process": [
+      "Online Examination Written Examination",
+      "Written Examination"
+    ],
+    "event_statuses": {
+      "admit_card_status": "Admit Card: Before Exam",
+      "exam_city_status": "Not mentioned",
+      "answer_key_status": "Not mentioned",
+      "result_status": "Not mentioned"
+    },
+    "apply_link": "https://deledregistration.cbrt.co.in/register",
+    "notification_link": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/DElEd-2027-Advt-English.pdf",
+    "official_website": "http://biharboardonline.bihar.gov.in/",
+    "result_link": "",
+    "admit_card_link": "",
+    "answer_key_link": "",
+    "verification": {
+      "verification_status": "NEEDS_REVIEW",
+      "official_domains_expected": [],
+      "official_source_checked": false,
+      "official_source_url": "",
+      "checks": [],
+      "verification_notes": [
+        "Official domain is not known for this organization yet."
+      ]
+    },
+    "notification_attachment_sent": true,
+    "notification_attachment_pending": false,
+    "processed_at": "2026-12-01T12:23:27.683575+00:00"
+  },
+  "change_history": [
+    {
+      "detected_at": "2026-12-10T17:58:48.207185+00:00",
+      "change_type": "MATERIAL_UPDATE",
+      "changes": [
+        {
+          "field": "important_dates.application_last_date",
+          "label": "Last date",
+          "old": "10 December 2026",
+          "new": "16 December 2026 Extended"
+        },
+        {
+          "field": "important_dates.fee_payment_last_date",
+          "label": "Fee payment last date",
+          "old": "10 December 2026 1st Dummy Admit Card : Notify Later 1st Dummy Admit Card",
+          "new": "16 December 2026 1st Dummy Admit Card : Notify Later 1st Dummy Admit Card"
+        }
+      ]
+    }
+  ],
+  "last_update": {
+    "has_material_update": true,
+    "change_type": "MATERIAL_UPDATE",
+    "changes": [
+      {
+        "field": "important_dates.application_last_date",
+        "label": "Last date",
+        "old": "10 December 2026",
+        "new": "16 December 2026 Extended"
+      },
+      {
+        "field": "important_dates.fee_payment_last_date",
+        "label": "Fee payment last date",
+        "old": "10 December 2026 1st Dummy Admit Card : Notify Later 1st Dummy Admit Card",
+        "new": "16 December 2026 1st Dummy Admit Card : Notify Later 1st Dummy Admit Card"
+      }
+    ]
+  },
+  "processed_at": "2026-12-10T17:58:48.207231+00:00"
 }
